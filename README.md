@@ -1,5 +1,7 @@
 # scrcpy-ime-sync
 
+> Unfortunately, this page is not available in English yet. You can translate it yourself, for example with your browser's built-in translator.
+
 Автоматическая синхронизация раскладки клавиатуры между Windows и Android (Gboard) при работе через `scrcpy --keyboard=uhid`.
 
 ## Зачем это нужно
